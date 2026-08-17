@@ -1,4 +1,4 @@
-const API_URL = "https://mental-health-score-predictor-1-ih2b.onrender.com";
+const API_URL = "https://mental-health-score-predictor-1-ih2b.onrender.com/predict";
 
 const form = document.getElementById("predictForm");
 const submitBtn = document.getElementById("submitBtn");
