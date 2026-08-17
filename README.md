@@ -6,6 +6,10 @@ A machine learning regression project that predicts a student's **Mental Health 
 
 **Live Demo** : https://mental-health-score-predictor-ml-8d6r.onrender.com
 
+
+<img width="960" height="509" alt="image" src="https://github.com/user-attachments/assets/788d196e-bae5-4c7d-a8e5-5975b2c7e625" />
+
+
 ## 📌 What It Does
 
 - **Input**: Student demographics (age, gender, country), social media usage (daily hours, phone unlocks, primary platform), and lifestyle factors (study hours, sleep hours, physical activity, stress level, academic level, purpose of social media use).
